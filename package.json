@@ -1,0 +1,12 @@
+{
+  "name": "ytube",
+  "version": "1.0.0",
+  "description": "A tool made on top of yt-dlp",
+  "license": "ISC",
+  "author": "rikod3",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "node main.js"
+  }
+}
